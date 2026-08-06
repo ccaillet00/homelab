@@ -1,0 +1,20 @@
+# Sensible Daten
+**/terraform.tfvars
+**/*.tfstate
+**/*.tfstate.backup
+**/.terraform/
+**/.terraform.lock.hcl
+
+# Ansible
+ansible/inventory/hosts.yml       # falls echte IPs drin, sonst Beispiel-Datei nutzen
+*.retry
+
+# SSH
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Sonstiges
+.DS_Store
+*.log
